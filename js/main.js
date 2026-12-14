@@ -993,10 +993,10 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typingElement) {
     new TypingEffect(typingElement, [
       'Full Stack Developer',
-      'Java & Spring Boot Expert',
-      'PG-DAC Certified',
-      'Problem Solver',
-      'Tech Enthusiast'
+      'Java & Spring Boot Developer',
+      'React & TypeScript Developer',
+      'Shopify Automation',
+      'Problem Solver'
     ]);
   }
 
