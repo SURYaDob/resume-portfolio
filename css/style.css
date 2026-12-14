@@ -289,7 +289,6 @@ ul {
   font-family: var(--font-sans);
   font-weight: 600;
   font-size: 0.9rem;
-  position: relative;
   overflow: hidden;
 }
 
