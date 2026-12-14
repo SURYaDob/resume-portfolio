@@ -481,7 +481,7 @@ class MouseFollower {
     };
     animate();
 
-    document.querySelectorAll('a, button, .btn, .skill-tag, .project-card, .avatar-frame').forEach((el) => {
+    document.querySelectorAll('a, button, .btn, .skill-tag, .project-card').forEach((el) => {
       el.addEventListener('mouseenter', () => {
         this.follower.style.width = '36px';
         this.follower.style.height = '36px';
@@ -546,9 +546,9 @@ class Navigation {
 
   toggleMenu() {
     this.isOpen = !this.isOpen;
-    this.hamburger.classList.toggle('active');
-    this.hamburger.setAttribute('aria-expanded', this.isOpen);
-    this.navLinks.classList.toggle('open');
+    this.hamburger?.classList.toggle('active');
+    this.hamburger?.setAttribute('aria-expanded', String(this.isOpen));
+    this.navLinks?.classList.toggle('open');
     document.body.style.overflow = this.isOpen ? 'hidden' : '';
   }
 
@@ -621,7 +621,7 @@ class ThemeToggle {
 
   applyTheme() {
     const theme = this.themes[this.currentIndex];
-    this.icon.textContent = this.icons[this.currentIndex];
+    if (this.icon) this.icon.textContent = this.icons[this.currentIndex];
 
     // Activate smooth CSS transition for all themed properties
     document.documentElement.classList.add('theme-switching');
@@ -676,13 +676,12 @@ class ButtonRipple {
 
 // =============================================
 // 3D TILT EFFECT (Simplified)
-// Gentle tilt on project cards and avatar frame only
+// Gentle tilt on project cards only
 // =============================================
 class TiltEffect {
   constructor() {
-    document.querySelectorAll('.project-card, .avatar-frame').forEach((el) => {
-      const isAvatar = el.classList.contains('avatar-frame');
-      const intensity = isAvatar ? 30 : 25;
+    document.querySelectorAll('.project-card').forEach((el) => {
+      const intensity = 25;
 
       el.addEventListener('mousemove', (e) => {
         const rect = el.getBoundingClientRect();
