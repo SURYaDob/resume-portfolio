@@ -587,8 +587,8 @@ class ThemeToggle {
   constructor() {
     this.toggle = document.querySelector('.theme-toggle');
     this.icon = this.toggle?.querySelector('.icon');
-    this.themes = ['dark', 'light', 'galaxy'];
-    this.icons = ['☀️', '🌙', '🌌'];
+    this.themes = ['dark', 'light'];
+    this.icons = ['🌙', '☀️'];
     this.init();
   }
 
@@ -598,7 +598,7 @@ class ThemeToggle {
 
     if (savedTheme) {
       this.currentIndex = this.themes.indexOf(savedTheme);
-      if (this.currentIndex === -1) this.currentIndex = prefersDark ? 0 : 1;
+      if (this.currentIndex === -1 || savedTheme === 'galaxy') this.currentIndex = prefersDark ? 0 : 1;
     } else {
       this.currentIndex = prefersDark ? 0 : 1;
     }
@@ -631,7 +631,6 @@ class ThemeToggle {
     const faviconMap = {
       dark: 'favicon.svg',
       light: 'favicon-light.svg',
-      galaxy: 'favicon-galaxy.svg',
     };
     const link = document.querySelector('link[rel="icon"]');
     if (link) {

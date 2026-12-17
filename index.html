@@ -257,7 +257,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <style>
-    body { margin: 0; font-family: 'Inter', sans-serif; background: #0a0a1a; color: #f0f0ff; }
+    body { margin: 0; font-family: 'Inter', sans-serif; background: #070b1a; color: #f1f5ff; }
   </style>
   <script>
     // Blocking script to prevent theme flash
@@ -310,9 +310,16 @@
       <a href="#education">Education</a>
       <a href="#experience">Experience</a>
       <a href="#achievements">Achievements</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#now">Now</a>
+      <a href="#github">GitHub</a>
       <a href="#contact">Contact</a>
     </div>
     <div style="display:flex;align-items:center;gap:8px;">
+      <button class="cmd-trigger" aria-label="Open command palette" title="Command palette (Ctrl+K)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <kbd>Ctrl K</kbd>
+      </button>
       <button class="theme-toggle" aria-label="Toggle theme mode" title="Switch theme">
         <span class="icon">&#9728;&#65039;</span>
       </button>
@@ -582,11 +589,23 @@
         <h2 class="section-title">Featured Projects</h2>
         <p class="section-subtitle">Full-stack applications built with Java, Spring Boot, and modern technologies.</p>
       </div>
+      <div class="project-filters reveal" role="group" aria-label="Filter projects by technology">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="java">Java</button>
+        <button class="filter-chip" data-filter="spring">Spring</button>
+        <button class="filter-chip" data-filter="react">React</button>
+        <button class="filter-chip" data-filter="javascript">JavaScript</button>
+        <button class="filter-chip" data-filter="database">Database</button>
+        <div class="project-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="project-search-input" type="text" placeholder="Search projects..." />
+        </div>
+      </div>
       <div class="projects-grid stagger-children">
         <!-- DreamzHub Operations Hub -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-7.png" alt="DreamzHub Operations Hub admin dashboard screenshot" loading="lazy" />
+            <img src="screenshots/dreamzhub-ops-hub.png" alt="DreamzHub Operations Hub admin dashboard screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/dreamzhub-ops-hub" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -625,7 +644,7 @@
         <!-- Product Page Publishing Studio -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-7.png" alt="Product Page Publishing Studio editor screenshot" loading="lazy" />
+            <img src="screenshots/product-page-studio.png" alt="Product Page Publishing Studio editor screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/product-page-studio" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -661,7 +680,7 @@
         <!-- Storefront Event and Alert Service -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-7.png" alt="Storefront Event and Alert Service dashboard screenshot" loading="lazy" />
+            <img src="screenshots/storefront-event-alert.png" alt="Storefront Event and Alert Service dashboard screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/storefront-event-alert" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -697,7 +716,7 @@
         <!-- JobPortal -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-6.png" alt="JobPortal Full Stack Job Portal screenshot" loading="lazy" />
+            <img src="screenshots/job-portal.png" alt="JobPortal Full Stack Job Portal screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/job-portal" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -734,7 +753,7 @@
         </div>
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-1.png" alt="Task Manager Web Application screenshot" loading="lazy" />
+            <img src="screenshots/task-manager.png" alt="Task Manager Web Application screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <div class="overlay-links-group">
                 <a href="https://github.com/SURYaDob/task-manager-springboot" target="_blank" rel="noopener noreferrer" class="overlay-link">
@@ -767,7 +786,7 @@
         </div>
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-2.png" alt="CDAC Website & Application screenshot" loading="lazy" />
+            <img src="screenshots/enterprise.png" alt="CDAC Admissions Portal dashboard screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <div class="overlay-links-group">
                 <a href="https://github.com/SURYaDob/enterprise" target="_blank" rel="noopener noreferrer" class="overlay-link">
@@ -801,7 +820,7 @@
         </div>
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-3.png" alt="Laundry Management System screenshot" loading="lazy" />
+            <img src="screenshots/laundry.png" alt="Laundry Management System screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <div class="overlay-links-group">
                 <a href="https://github.com/SURYaDob/laundry-system" target="_blank" rel="noopener noreferrer" class="overlay-link">
@@ -835,7 +854,7 @@
         </div>
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-4.png" alt="Student Management System screenshot" loading="lazy" />
+            <img src="screenshots/student-management.png" alt="Student Management System screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/student-management-system" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -868,7 +887,7 @@
         <!-- Inventory Management System -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <img src="screenshots/project-5.png" alt="Inventory Management & Billing System screenshot" loading="lazy" />
+            <img src="screenshots/inventory-management.png" alt="Inventory Management & Billing System screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <div class="overlay-links-group">
                 <a href="https://github.com/SURYaDob/inventory-management-system" target="_blank" rel="noopener noreferrer" class="overlay-link">
@@ -943,10 +962,7 @@
         <!-- Ved Sanjeevani Analytics -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <div class="project-screenshot-placeholder" style="background: linear-gradient(135deg, rgba(108,99,255,0.28), rgba(0,212,170,0.15));">
-              <span class="placeholder-icon">&#128202;</span>
-              <span class="placeholder-label">Analytics Dashboard</span>
-            </div>
+            <img src="screenshots/ved-sanjeevani-analytics.png" alt="Ved Sanjeevani Analytics dashboard screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/ved-sanjeevani-analytics" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -980,10 +996,7 @@
         <!-- Universal Financial Dashboard -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <div class="project-screenshot-placeholder" style="background: linear-gradient(135deg, rgba(0,212,170,0.25), rgba(108,99,255,0.15));">
-              <span class="placeholder-icon">&#128176;</span>
-              <span class="placeholder-label">Desktop Finance App</span>
-            </div>
+            <img src="screenshots/universal-financial-dashboard.png" alt="Universal Financial Dashboard screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <a href="https://github.com/SURYaDob/universal-financial-dashboard" target="_blank" rel="noopener noreferrer" class="overlay-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
@@ -1016,10 +1029,7 @@
         <!-- DreamzHub Analytics -->
         <div class="project-card glass-card">
           <div class="project-screenshot">
-            <div class="project-screenshot-placeholder" style="background: linear-gradient(135deg, rgba(107,203,255,0.28), rgba(255,45,149,0.15));">
-              <span class="placeholder-icon">&#128200;</span>
-              <span class="placeholder-label">Analytics Prototype</span>
-            </div>
+            <img src="screenshots/dreamzhub-analytics.png" alt="Dreamzhub Analytics dashboard screenshot" loading="lazy" />
             <div class="project-screenshot-overlay">
               <div class="overlay-links-group">
                 <a href="https://github.com/SURYaDob/dreamzhub-frontend" target="_blank" rel="noopener noreferrer" class="overlay-link">
@@ -1276,10 +1286,11 @@
           <h4>GitHub</h4>
           <p>View my projects</p>
         </a>
-        <div class="contact-card glass-card">
+        <div class="contact-card glass-card contact-copy" data-copy="surajdobale29@gmail.com">
           <div class="contact-card-icon">&#9993;&#65039;</div>
           <h4>Email</h4>
           <p>surajdobale29@gmail.com</p>
+          <span class="copy-hint">Click to copy</span>
         </div>
         <div class="contact-card glass-card">
           <div class="contact-card-icon">&#128222;</div>
@@ -1321,6 +1332,147 @@
   <!-- Mouse follower (decorative) -->
   <div class="mouse-follower" aria-hidden="true"></div>
 
+  <!-- Toast notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Command Palette (Ctrl/Cmd + K) -->
+  <div id="cmd-palette" class="cmd-palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="cmd-palette-backdrop"></div>
+    <div class="cmd-palette-panel">
+      <div class="cmd-palette-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="cmd-input" type="text" placeholder="Type a command or search..." autocomplete="off" />
+        <kbd>Esc</kbd>
+      </div>
+      <div id="cmd-results" class="cmd-palette-results"></div>
+      <div class="cmd-palette-footer">
+        <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+        <span><kbd>Enter</kbd> select</span>
+        <span><kbd>Esc</kbd> close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Terminal Widget -->
+  <section id="terminal" class="section terminal-section" aria-label="Interactive terminal">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="12" height="12" style="margin-right:4px;"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          Playground
+        </span>
+        <h2 class="section-title">Interactive Terminal</h2>
+        <p class="section-subtitle">Type a command and explore my portfolio like a developer. Try <code>help</code>.</p>
+      </div>
+      <div class="terminal-card glass-card reveal-scale">
+        <div class="terminal-bar">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+          <span class="terminal-title">suraj@portfolio ~ %</span>
+        </div>
+        <div id="terminal-output" class="terminal-output"></div>
+        <div class="terminal-input-row">
+          <span class="terminal-prompt">$</span>
+          <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="type a command..." />
+        </div>
+      </div>
+      <div class="terminal-samples reveal">
+        <p class="terminal-samples-title">Try these commands:</p>
+        <div class="terminal-samples-list">
+          <button class="sample-cmd" data-cmd="help">help</button>
+          <button class="sample-cmd" data-cmd="party">party</button>
+          <button class="sample-cmd" data-cmd="fireworks">fireworks</button>
+          <button class="sample-cmd" data-cmd="snow">snow</button>
+          <button class="sample-cmd" data-cmd="hearts">hearts</button>
+          <button class="sample-cmd" data-cmd="stars">stars</button>
+          <button class="sample-cmd" data-cmd="spin">spin</button>
+          <button class="sample-cmd" data-cmd="shake">shake</button>
+          <button class="sample-cmd" data-cmd="rainbow">rainbow</button>
+          <button class="sample-cmd" data-cmd="boom">boom</button>
+          <button class="sample-cmd" data-cmd="dance">dance</button>
+          <button class="sample-cmd" data-cmd="matrix">matrix</button>
+          <button class="sample-cmd" data-cmd="rocket">rocket</button>
+          <button class="sample-cmd" data-cmd="balloon">balloon</button>
+          <button class="sample-cmd" data-cmd="vortex">vortex</button>
+          <button class="sample-cmd" data-cmd="galaxy2">galaxy2</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Now / Currently section -->
+  <section id="now" class="section now-section" aria-label="What I am doing now">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="12" height="12" style="margin-right:4px;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Now
+        </span>
+        <h2 class="section-title">What I'm Doing Now</h2>
+        <p class="section-subtitle">A living snapshot of what I'm building, learning, and exploring right now.</p>
+      </div>
+      <div class="now-grid stagger-children">
+        <div class="now-card glass-card">
+          <div class="now-card-icon">&#128640;</div>
+          <h4>Building</h4>
+          <p>Full-stack features at Dreamzhub across 8 storefronts, plus new portfolio projects with Spring Boot, React and TypeScript.</p>
+        </div>
+        <div class="now-card glass-card">
+          <div class="now-card-icon">&#128218;</div>
+          <h4>Learning</h4>
+          <p>Advanced React patterns, Docker and CI/CD, and system design for scalable backend services.</p>
+        </div>
+        <div class="now-card glass-card">
+          <div class="now-card-icon">&#128161;</div>
+          <h4>Exploring</h4>
+          <p>WebGL motion, command palettes, and creative developer portfolio ideas.</p>
+        </div>
+        <div class="now-card glass-card">
+          <div class="now-card-icon">&#127919;</div>
+          <h4>Goal</h4>
+          <p>Land a Full Stack Java Developer role and ship products that real users love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Live Stats -->
+  <section id="github" class="section github-section" aria-label="GitHub activity">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12" style="margin-right:4px;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </span>
+        <h2 class="section-title">GitHub Activity</h2>
+        <p class="section-subtitle">Live stats pulled from my GitHub profile.</p>
+      </div>
+      <div id="github-stats" class="github-stats-grid stagger-children">
+        <div class="github-stat-card glass-card"><div class="github-stat-value" id="gh-repos">--</div><div class="github-stat-label">Public Repos</div></div>
+        <div class="github-stat-card glass-card"><div class="github-stat-value" id="gh-followers">--</div><div class="github-stat-label">Followers</div></div>
+        <div class="github-stat-card glass-card"><div class="github-stat-value" id="gh-following">--</div><div class="github-stat-label">Following</div></div>
+        <div class="github-stat-card glass-card"><div class="github-stat-value" id="gh-stars">--</div><div class="github-stat-label">Stars Earned</div></div>
+      </div>
+      <div id="gh-recent" class="gh-recent glass-card reveal"></div>
+    </div>
+  </section>
+
+  <!-- Accent color picker -->
+  <div id="accent-picker" class="accent-picker" aria-label="Accent color picker">
+    <button class="accent-picker-toggle" aria-label="Choose accent color" title="Accent color">&#127912;</button>
+    <div class="accent-picker-menu" hidden>
+      <button data-accent="purple" style="--c:#6c63ff" aria-label="Purple accent"></button>
+      <button data-accent="teal" style="--c:#00d4aa" aria-label="Teal accent"></button>
+      <button data-accent="pink" style="--c:#ff2d95" aria-label="Pink accent"></button>
+      <button data-accent="amber" style="--c:#ffd700" aria-label="Amber accent"></button>
+      <button data-accent="blue" style="--c:#6bcbff" aria-label="Blue accent"></button>
+    </div>
+  </div>
+
+  <!-- Back to Top (existing) -->
+
   <script src="js/main.js"></script>
+  <script src="js/creative.js"></script>
 </body>
 </html>
