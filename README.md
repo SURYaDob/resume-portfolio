@@ -25,6 +25,14 @@
 
 <br/>
 
+<div align="center">
+  <img src="screenshots/mobile.png" alt="Portfolio - Mobile View" width="320" style="border-radius: 12px; border: 1px solid rgba(108, 99, 255, 0.2); box-shadow: 0 8px 32px rgba(0,0,0,0.3);" />
+  <br/>
+  <sub>📱 Mobile responsive view</sub>
+</div>
+
+<br/>
+
 ## 📋 About This Repository
 
 This repository contains my professional portfolio website and ATS-optimized resume. It serves as a central hub for recruiters and hiring managers to evaluate my skills, experience, and projects as a **Full Stack Java Developer**.

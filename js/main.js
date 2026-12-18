@@ -395,7 +395,7 @@ class ScrollReveal {
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
+      { threshold: 0, rootMargin: '0px' }
     );
 
     this.init();
@@ -409,6 +409,11 @@ class ScrollReveal {
     document.querySelectorAll('.skill-bar-fill').forEach((el) => {
       this.observer.observe(el);
     });
+
+    // Fallback: ensure content is visible even if observer never fires
+    setTimeout(() => {
+      document.querySelectorAll('.stagger-children').forEach((el) => el.classList.add('visible'));
+    }, 1500);
   }
 }
 
