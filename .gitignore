@@ -1,0 +1,24 @@
+# Build artifacts
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS / temp
+~$*
+*.tmp
+*.log
+server.log
+
+# Node
+node_modules/
+
+# Misc
+.DS_Store
+Thumbs.db
